@@ -144,9 +144,13 @@ A centralised exception register should also be maintained, documenting the natu
 
 <img width="1507" height="858" alt="image" src="https://github.com/user-attachments/assets/c47f1b7d-626f-4c88-90c7-3c88fd6f4f7c" />
 
+
 <img width="1507" height="858" alt="image" src="https://github.com/user-attachments/assets/7e24fb59-9428-4087-9244-abe01e756358" />
+
 
 <img width="1507" height="858" alt="image" src="https://github.com/user-attachments/assets/5a1c7668-f4c4-4e7f-8910-ba7714a723f5" />
 
+
 <img width="1507" height="858" alt="image" src="https://github.com/user-attachments/assets/1590afde-f4ae-494d-ac17-37eb297f8c45" />
+
 
